@@ -1,0 +1,35 @@
+/* DRS UI 0.1.0 · opt in on the document root with data-drs-ui.
+   Variables only. Each resource owns its canvas, input, layout and visibility. */
+html[data-drs-ui] {
+  --drs-base: #0c1015;
+  --drs-panel: #10151b;
+  --drs-raised: #192128;
+  --drs-control: #1a222a;
+  --drs-hover: #28343d;
+  --drs-quiet: #222c34;
+  --drs-text: #f5f8fb;
+  --drs-secondary: #dae2e9;
+  --drs-muted: #b4c0cc;
+  --drs-faint: #9eacb8;
+  --drs-line: #34404a;
+  --drs-divider: #303c46;
+  --drs-field-line: #738496;
+  --drs-accent: #60efb1;
+  --drs-on-accent: #09271e;
+  --drs-accent-hover: #9affd5;
+  --drs-selected: #15392f;
+  --drs-focus: #ffda8a;
+  --drs-success: #60efb1;
+  --drs-danger: #ff909a;
+  --drs-danger-panel: #411d29;
+  --drs-small: .75rem;
+  --drs-label: .8125rem;
+  --drs-value: 1.0625rem;
+  --drs-space-1: 4px;
+  --drs-space-2: 8px;
+  --drs-space-3: 12px;
+  --drs-space-4: 16px;
+  --drs-radius: 10px;
+  --drs-action-height: 44px;
+  --drs-ring: 3px solid var(--drs-focus);
+}

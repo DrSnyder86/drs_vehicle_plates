@@ -1,0 +1,48 @@
+DrSnyder Vehicle Plates License
+Copyright (c) 2026 DrSnyder. All rights reserved.
+
+1. Scope
+
+This license covers DrSnyder's original work in this distribution of
+drs_vehicle_plates, including the code, interface, translations, plate
+artwork, textures, documentation and screenshots.
+
+2. Permission to run the resource
+
+DrSnyder grants you a nonexclusive, royalty-free, nontransferable license
+to download, install, back up and run this resource on FiveM servers you
+operate. Players may receive, cache and run the files through FiveM as
+needed to connect and play. Keep this license and all credits intact.
+
+You may set the documented options in config.lua for your own installation.
+This permission covers settings such as language, menu commands and feature
+switches. It does not cover changes to the plate definitions or artwork.
+
+3. Written permission required
+
+Except as expressly permitted above, you must obtain prior written
+permission from DrSnyder before you do any of the following.
+
+- Sell, resell, rent, sublicense or charge for access to this resource or
+  any part of it, including as part of a paid bundle or server package.
+- Edit, adapt, translate, rebrand or create derivative works from any part
+  of this resource, including its code, artwork, textures and interface.
+- Republish, redistribute, mirror or share copies of this resource, in
+  whole or in part, whether free of charge or for payment.
+- Extract or reuse any part of the resource in another project.
+
+You may share a link to the author's original distribution. To request
+permission, contact DrSnyder in writing and describe the intended use.
+
+4. Other rights
+
+All other rights are reserved. This license does not limit rights that
+applicable law makes nonwaivable or rights granted separately under the
+terms of a hosting platform such as GitHub. Third-party materials,
+names and trademarks remain subject to their owners' rights.
+
+5. Warranty and liability
+
+The resource is provided as is, without warranties of any kind. To the
+extent permitted by law, DrSnyder is not liable for damages arising from
+the use of, or inability to use, this resource.
