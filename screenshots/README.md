@@ -1,7 +1,9 @@
 # Vehicle plate browser previews
 
-These screenshots come from the drs_Dev website previewer. They were not taken in FiveM.
+These screenshots were captured in a browser, not during gameplay in FiveM.
 
-The numbered files show all 13 designs with **DRSNYDER** as sample text. `plate-menu.png` shows the website menu with Leonida selected. The **Plate text** field is for trying out lettering in the browser only. In game, changing the plate design keeps the vehicle’s existing registration.
+The numbered files show all 13 designs in the drs_Dev website previewer with **DRSNYDER** as sample text.
+
+`plate-menu.png` shows the resource’s `/plates` driver menu with Leonida selected. Drivers can change the design, but the vehicle keeps its registration. Only the website demo lets you edit the sample text.
 
 Artwork by DrSnyder. The DrSnyder Vehicle Plates License applies.
